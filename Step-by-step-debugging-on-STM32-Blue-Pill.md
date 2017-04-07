@@ -62,7 +62,7 @@ While openocd is running, run the gdb version of your toolchain or the one from 
 ## QtCreator
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
 * Project Name: ArduinoBluePillBlinky
-* Location: /<path to your homedir>/Arduino/BluePillBlinky
+* Location: /path to your homedir/Arduino/BluePillBlinky
 
 ### Debugger setup
 Tools -> Options -> Build&Run -> Debuggers -> Add  
