@@ -93,13 +93,13 @@ Press Ctrl+5 -> Add Kit (or change the current Kit by clicking on the current ki
 #### Build settings for Arduino toolchain
 * Build directory: `$HOME/build`
 * Build steps
- * Custom process step command: `$HOME/Downloads/arduino-1.6.9/arduino`
- * Custom process step arguments: `--verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103C8 --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz /home/ctack/Arduino/BluePillBlinky/BluePillBlinky.ino --verbose`
- * Custom process step working directory: `%{buildDir}`
+    * Custom process step command: `$HOME/Downloads/arduino-1.6.9/arduino`
+    * Custom process step arguments: `--verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103C8 --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz /home/ctack/Arduino/BluePillBlinky/BluePillBlinky.ino --verbose`
+    * Custom process step working directory: `%{buildDir}`
 * Clean steps
- * Custom process step command: `rm`
- * Custom process step argument: `-rf $HOME/build`
- * Custom process step working directory: `%{buildDir}`
+    * Custom process step command: `rm`
+    * Custom process step argument: `-rf $HOME/build`
+    * Custom process step working directory: `%{buildDir}`
 ![QtCreator Kit setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/build_bluePill.png)
 
 #### Run settings
