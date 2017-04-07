@@ -63,3 +63,45 @@ While openocd is running, run the gdb version of your toolchain or the one from 
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
 * Project Name: ArduinoBluePillBlinky
 * Location: /<path to your homedir>/Arduino/BluePillBlinky
+
+### Debugger setup
+Tools -> Options -> Build&Run -> Debuggers -> Add  
+![QtCreator BareMetal setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/arm-none-eabi_debugger.png)
+
+### Enabling the BareMetal plugin
+Help -> About Plugins... -> Device Support -> BareMetal  
+This is a plugin developed by Tim Sander.  If you want to see that guy in action, watch the [FOSDEM video](http://video.fosdem.org/2015/devroom-embedded/uc_qtcreator.mp4).
+
+### BareMetal setup
+Tools -> Options -> BareMetal -> Add -> OpenOCD  
+Configuration file = /usr/share/openocd/scripts/board/st_nucleo_f103rb.cfg  
+![QtCreator BareMetal setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/bareMetal_bluepill.png)
+
+### Devices setup
+Tools -> Options -> Devices -> Add -> Bare Metal Device -> Start Wizard -> GDB server provider: Blue_Pill
+![QtCreator Devices setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/devices_bluepill.png)
+
+### Kit setup
+Tools -> Options -> Build&Run -> Kits -> Add  
+This step ties all of the above steps together  
+![QtCreator Kit setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/kits_bluePill.png)
+
+### Attaching the kit to your project
+Press Ctrl+5 -> Add Kit (or change the current Kit by clicking on the current kit)
+
+### Project settings
+#### Build settings for Arduino toolchain
+* Build directory: `$HOME/build`
+* Build steps
+ * Custom process step command: `$HOME/Downloads/arduino-1.6.9/arduino`
+ * Custom process step arguments: `--verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103C8 --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz /home/ctack/Arduino/BluePillBlinky/BluePillBlinky.ino --verbose`
+ * Custom process step working directory: `%{buildDir}`
+* Clean steps
+ * Custom process step command: `rm`
+ * Custom process step argument: `-rf $HOME/build`
+ * Custom process step working directory: `%{buildDir}`
+![QtCreator Kit setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/build_bluePill.png)
+
+#### Run settings
+You'll first have to build the elf-file before you can select it in this step
+![QtCreator Kit setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/runsettings_bluePill.png)
