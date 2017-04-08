@@ -1,8 +1,11 @@
-# Hardware adjustments
-1. Blue pill: R10 0603 resistor : Replace 10K by 1K5
-2. Blue pill: leave jumper on BOOT0 to GND (jumper closest to B10)
-2. Stm32Nucleo: Remove jumpers on CN2 (ST-LINK NUCLEO)
-3. Stm32Nucleo: Open SB12 (NRST)
+# Hardware
+## Blue Pill adjustments
+1. R10 0603 resistor : Replace 10K by 1K5
+2. Leave jumper on BOOT0 to GND (jumper closest to B10)
+
+## STM32Nucleo adjustments
+1. Remove jumpers on CN2 (ST-LINK NUCLEO)
+2. Stm32Nucleo: Open SB12 (NRST)
 
 ## Hardware interconnection
 | PIN CN4 | ST-LINK    | Blue Pill |
@@ -12,10 +15,27 @@
 | 3       | GND        | G         |
 | 4       | SWDIO      | DIO       |
 | 5       | NRST       | R         |
-|         |            |           |
-|         | CN10.8 (5V power out)| 5V        |
 
-## Pinout
+#### Optionally powering the Blue Pill from the ST-LINK
+If you're not powering the Blue Pill through its USB-connector, you can connect CN10.8 (5V power out) of Nucleo ST-LINK to 5V of the Blue Pill.
+
+#### Optionally connecting Serial1 of Blue Pill to virtual COM-port of ST-LINK
+This connection has the advantage of already being available on startup of the Blue Pill, unlike its internal USB virtual COM-port.
+
+* Open SB13 and SB14 of the ST-LINK
+
+| PIN CN3 | ST-LINK    | Blue Pill |
+|---------|------------|-----------|
+| TX      | RX-TARGET  | A10       |
+| RX      | TX-TARGET  | A9        |
+
+## Blue Pill Remarks
+* The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
+* Arduino-toolchain:
+    * "Serial" is the USB virtual comport of the Blue Pill.  If you want to print data in the setup(), your PC might not have seen it because it's trying to open virtual COM-port.
+    * Serial1 of Blue Pill is on PA9 (TX) and PA10 (RX)
+
+## Blue Pill Pinout
 ![Blue Pill Pinout](http://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
 
 ## More information
