@@ -125,3 +125,9 @@ Press Ctrl+5 -> Add Kit (or change the current Kit by clicking on the current ki
 #### Run settings
 You'll first have to build the elf-file before you can select it in this step
 ![QtCreator Kit setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/runsettings_bluePill.png)
+
+# Flashing the firmware
+If you already have a serial connection on A9 and A10, it's easy to flash the firmware using the Arduino toolchain.
+## More info
+* [STM32F103C8T6 Blue Pill Board with Arduino IDE on Linux](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/)
+* [CuVoodoo](https://wiki.cuvoodoo.info/doku.php?id=stm32f1xx) (many different flashing options listed)
