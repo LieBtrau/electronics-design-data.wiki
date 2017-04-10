@@ -26,14 +26,15 @@ This connection has the advantage of already being available on startup of the B
 
 | PIN CN3 | ST-LINK    | Blue Pill |
 |---------|------------|-----------|
-| TX      | RX-TARGET  | A10       |
 | RX      | TX-TARGET  | A9        |
+| TX      | RX-TARGET  | A10       |
 
 ## Blue Pill Remarks
 * The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
 * Arduino-toolchain:
-    * "Serial" is the USB virtual comport of the Blue Pill.  If you want to print data in the setup(), your PC might not have seen it because it's trying to open virtual COM-port.
-    * Serial1 of Blue Pill is on PA9 (TX) and PA10 (RX)
+    * "Serial" is the USB virtual comport of the Blue Pill, if compiling with -DSERIAL_USB.  If you want to print data in the setup(), your PC might not have seen it because it's trying to open virtual COM-port.
+    * Serial1 of Blue Pill is on PA9 (UART1TX) and PA10 (UART1RX), when compiling with -DSERIAL_USB.
+    * When not compiling with -DSERIAL_USB, Serial1 becomes UART2.
 
 ## Blue Pill Pinout
 ![Blue Pill Pinout](http://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
