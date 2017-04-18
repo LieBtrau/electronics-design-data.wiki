@@ -20,14 +20,16 @@
 If you're not powering the Blue Pill through its USB-connector, you can connect CN10.8 (5V power out) of Nucleo ST-LINK to 5V of the Blue Pill.
 
 #### Optionally connecting Serial1 of Blue Pill to virtual COM-port of ST-LINK
-This connection has the advantage of already being available on startup of the Blue Pill, unlike its internal USB virtual COM-port.
+This connection has the advantage of already being available on startup of the Blue Pill, unlike its internal USB virtual COM-port. 
+During debugging low power application, where the MCU frequently goes to standby or stop modes, the debug connection will be lost.  The ST-LINK will not send the UART data through.  In those cases it might be beneficial to use one of these overpriced FTDI USB TTL cables to connect the MCU UART port to your PC.
 
 * Open SB13 and SB14 of the ST-LINK
 
-| PIN CN3 | ST-LINK    | Blue Pill |
-|---------|------------|-----------|
-| RX      | TX-TARGET  | A9        |
-| TX      | RX-TARGET  | A10       |
+| Blue Pill | PIN CN3 | ST-LINK    | FTDI USB TTL Cable |
+|-----------|---------|------------|--------------------|
+| A9        | RX      | TX-TARGET  | YELLOW             |
+| A10       | TX      | RX-TARGET  | ORANGE             |
+| G         |         |            | BLACK              |
 
 ## Blue Pill Remarks
 * The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
