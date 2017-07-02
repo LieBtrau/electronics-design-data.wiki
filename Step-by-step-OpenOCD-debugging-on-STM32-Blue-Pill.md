@@ -4,8 +4,9 @@
 2. Leave jumper on BOOT0 to GND (jumper closest to B10)
 
 ## STM32Nucleo adjustments
+The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
 1. Remove jumpers on CN2 (ST-LINK NUCLEO)
-2. Stm32Nucleo: Open SB12 (NRST)
+2. Open SB12 (NRST)
 
 ## Hardware interconnection
 | PIN CN4 | ST-LINK    | Blue Pill |
@@ -20,10 +21,12 @@
 If you're not powering the Blue Pill through its USB-connector, you can connect CN10.8 (5V power out) of Nucleo ST-LINK to 5V of the Blue Pill.
 
 #### Optionally connecting Serial1 of Blue Pill to virtual COM-port of ST-LINK
-This connection has the advantage of already being available on startup of the Blue Pill, unlike its internal USB virtual COM-port. 
-During debugging low power application, where the MCU frequently goes to standby or stop modes, the debug connection will be lost.  The ST-LINK will not send the UART data through.  In those cases it might be beneficial to use one of these overpriced FTDI USB TTL cables to connect the MCU UART port to your PC.
+There are two options for a serial connection from the Blue pill to the PC.
+* Either you use the Blue Pill virtual COM-port and connect a USB cable from the Blue Pill to the PC.  This has the disadvantage that you can't send debug info as long as the USB connection of the Blue Pill hasn't enumerated correctly.  The virtual COM-port also eats up 6K of flash and an unknown amount of RAM.
+* The second option is to use the UART connection using the pins listed below.  This connection has the advantage of already being available on startup of the Blue Pill. 
+You can connect this UART to the UART pins of the ST-Link debugger.  During debugging low power application, where the MCU frequently goes to standby or stop modes, the debug connection will be lost.  The ST-LINK will not send the UART data through.  In those cases it might be beneficial to use one of these overpriced FTDI USB TTL cables to connect the Blue Pill UART port to your PC.
 
-* Open SB13 and SB14 of the ST-LINK
+* Open SB13 and SB14 of the ST-LINK debugger
 
 | Blue Pill | PIN CN3 | ST-LINK    | FTDI USB TTL Cable |
 |-----------|---------|------------|--------------------|
