@@ -10,7 +10,7 @@ The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
 2. Open SB12 (NRST)
 
 ## Hardware interconnection
-| PIN CN4 | ST-LINK    | Blue Pill |
+| PIN CN4 | ST-LINK SIGNAL NAME   | Blue Pill |
 |---------|------------|-----------|
 | 1       | VDD-TARGET | 3.3       |
 | 2       | SWCLK      | DCLK      |
