@@ -63,12 +63,12 @@ The following command line has the virtual COM-port of the BluePill disabled.  "
 ## Checking openOcd connection
 Open a terminal and run the following command
 
-    :~$ openocd -f interface/stlink-v2-1.cfg -f target/stm32f1x_stlink.cfg  
+    :~$ openocd -f interface/stlink-v2-1.cfg -f target/stm32f1x.cfg  
 
 The output should show some messages starting with "Info :"  
 If that is not the case, run the openocd command with debugging info enabled and see if you can find where it goes wrong.
 
-    :~$ openocd -f interface/stlink-v2-1.cfg -f target/stm32f1x_stlink.cfg -d  
+    :~$ openocd -f interface/stlink-v2-1.cfg -f target/stm32f1x.cfg -d  
 
 ## Check with gdb
 While openocd is running, run the gdb version of your toolchain or the one from Fedora in another terminal window.  The following commands should work without generating errors.
