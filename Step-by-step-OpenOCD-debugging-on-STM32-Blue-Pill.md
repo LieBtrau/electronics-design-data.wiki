@@ -70,6 +70,8 @@ If that is not the case, run the openocd command with debugging info enabled and
 
     :~$ openocd -f interface/stlink-v2-1.cfg -f target/stm32f1x.cfg -d  
 
+Pressing the reset button one might fix the debug connection.
+
 ## Check with gdb
 While openocd is running, run the gdb version of your toolchain or the one from Fedora in another terminal window.  The following commands should work without generating errors.
 
