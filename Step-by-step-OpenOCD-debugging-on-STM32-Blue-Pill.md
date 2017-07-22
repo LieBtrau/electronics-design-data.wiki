@@ -90,6 +90,14 @@ While openocd is running, run the gdb version of your toolchain or the one from 
 [Roger Clark](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux)
 
 # Setting up IDE
+## Arduino
+If you connect the Blue Pill with an ST-Link debugger and want to test something quickly with the Arduino IDE, this is the way to go.  Remember that the USB-Serial will be enabled.  So if you want to send serial messages to the STLink that is connected to PA9 & PA10, you'll have to use "Serial1" in your sketch.
+* Tools -> Board -> Generic STM32F103C series
+* Tools -> Variant -> STM32F103C8 (20K RAM, 64K Flash)
+* Tools -> CPU-speed -> 72MHz (normal)
+* Tools -> Upload method -> STLink
+You may have to push the reset button to start your sketch.
+
 ## QtCreator
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
 * Project Name: ArduinoBluePillBlinky
