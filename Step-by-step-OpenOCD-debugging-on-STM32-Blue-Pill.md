@@ -95,7 +95,8 @@ If you connect the Blue Pill with an ST-Link debugger and want to test something
 * Tools -> Board -> Generic STM32F103C series
 * Tools -> Variant -> STM32F103C8 (20K RAM, 64K Flash)
 * Tools -> CPU-speed -> 72MHz (normal)
-* Tools -> Upload method -> STLink
+* Tools -> Upload method -> STLink    
+
 You may have to push the reset button to start your sketch.
 
 ## QtCreator
