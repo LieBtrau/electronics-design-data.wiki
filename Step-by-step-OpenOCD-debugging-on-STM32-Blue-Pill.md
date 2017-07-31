@@ -40,6 +40,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 * Arduino-toolchain:
     * Depending of the upload method selected using compiling, the behavior of the "Serial" object will be different.  Some upload methods enable the compiler option "-DSERIAL-USB", which makes the "Serial" object use the virtual COM-port of the Blue Pill, otherwise UART1 (PA9 & PA10) is used.
     * Enabling the compiler option "-DSERIAL-USB" will cost you 6K flash- and 1K RAM-space.
+* The STM32F103C**8**T6 is really a 64K part, not 128K.
 
 ## Blue Pill Pinout
 ![Blue Pill Pinout](http://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
@@ -53,7 +54,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 The following command line has the virtual COM-port of the BluePill disabled.  "Serial" is UART1, "Serial1" is UART2.
 
-    arduino --verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103CB --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz --pref custom_upload_method=genericSTM32F103C_serialMethod $HOME/git/Click_BLE2_RN4020/examples/rn4020-ex1/rn4020-ex1.ino --verbose  
+    arduino --verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103C8 --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz --pref custom_upload_method=genericSTM32F103C_serialMethod $HOME/git/Click_BLE2_RN4020/examples/rn4020-ex1/rn4020-ex1.ino --verbose  
 
 ## More information
 * [STM32F103RB Nucleo toolchain setup](https://github.com/LieBtrau/Aiakos/wiki/STM32F103RB-Nucleo-toolchain-setup)
