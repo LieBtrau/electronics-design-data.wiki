@@ -1,8 +1,13 @@
 # Hardware
 ## Blue Pill adjustments
-1. R10 0603 resistor : Replace 10K by 1K5
-2. Leave jumper on BOOT0 to GND (jumper closest to B10)
-3. If low power operation is required, replace U1 by [Richtek RT9073N-33GB](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587)
+* R10 0603 resistor : Replace 10K by 1K5
+* Leave jumper on BOOT0 to GND (jumper closest to B10)
+
+### Low power
+* Replace U1 by [Richtek RT9073N-33GB](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587)
+
+### More flash memory
+* If you want 128K flash instead of 64K, replace U2 by STM32F103C**B**T6.
 
 ## STM32Nucleo adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
