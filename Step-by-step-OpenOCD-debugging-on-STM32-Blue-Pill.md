@@ -7,7 +7,7 @@
 * Replace U1 by [Richtek RT9073N-33GB](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587)
 
 ### More flash memory
-* If you want 128K flash instead of 64K, replace U2 by STM32F103C**B**T6.
+* If you want 128K flash instead of 64K, replace U2 by [STM32F103C**B**T6](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420).
 
 ## STM32Nucleo adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
