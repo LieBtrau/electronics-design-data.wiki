@@ -1,4 +1,8 @@
 # Hardware
+## Where to buy?
+* [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino/32326304541.html)
+* [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-ForArduin/32282374854.html)
+
 ## Blue Pill adjustments
 * R10 0603 resistor : Replace 10K by 1K5
 * Leave jumper on BOOT0 to GND (jumper closest to B10)
@@ -9,7 +13,7 @@
 ### More flash memory
 * If you want 128K flash instead of 64K, replace U2 by [STM32F103C**B**T6](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420).
 
-## STM32Nucleo adjustments
+## STM32Nucleo as debugger : adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
 1. Remove jumpers on CN2 (ST-LINK NUCLEO)
 2. Open SB12 (NRST)
@@ -54,6 +58,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 * [ST Website: Nucleo32](http://www.st.com/content/ccc/resource/technical/document/user_manual/98/2e/fa/4b/e0/82/43/b7/DM00105823.pdf/files/DM00105823.pdf/jcr:content/translations/en.DM00105823.pdf)
 * [Blue Pill STM32Duino](http://wiki.stm32duino.com/index.php?title=Blue_Pill)
 * [Pin names for Arduino build](https://github.com/rogerclarkmelbourne/Arduino_STM32/tree/master/STM32F1/variants/generic_stm32f103c)
+* [Roger Clark info](http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/)
 
 # Command line build using the Arduino-toolchain
 
