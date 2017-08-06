@@ -67,6 +67,10 @@ The QtCreator BareMetal setup is different for this nucleo board.  Use "usr/shar
 [Screenshot of Kit setup (bot)](https://drive.google.com/open?id=0B5_mAlpV8IjvbTR6YzhMOUt3eFE)  
 [Screenshot of Run Settings](https://drive.google.com/open?id=0B5_mAlpV8IjveDdES09GbzBKaEE)  
 
+## Serial ports
+* USART2 is connected to the debugger part of the Nucleo.
+* See [Nucleo pin mapping](https://github.com/rogerclarkmelbourne/Arduino_STM32/blob/master/STM32F1/variants/nucleo_f103rb/board.cpp) for the mapping of Serial objects to port pins.
+
 ## Other
 * [PlatformIO](http://platformio.org/)
 * [System Workbench for SMT32](http://www.st.com/en/development-tools/sw4stm32.html)
