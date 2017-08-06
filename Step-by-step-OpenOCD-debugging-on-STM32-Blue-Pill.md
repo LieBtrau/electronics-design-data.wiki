@@ -26,7 +26,7 @@ The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
 #### Optionally powering the Blue Pill from the ST-LINK
 If you're not powering the Blue Pill through its USB-connector, you can connect CN10.8 (5V power out) of Nucleo ST-LINK to 5V of the Blue Pill.
 
-#### Optionally connecting Serial1 of Blue Pill to virtual COM-port of ST-LINK
+#### Optionally connecting UART1 of Blue Pill to virtual COM-port of ST-LINK
 There are two options for a serial connection from the Blue pill to the PC.
 * Either you use the Blue Pill virtual COM-port and connect a USB cable from the Blue Pill to the PC.  This has the disadvantage that you can't send debug info as long as the USB connection of the Blue Pill hasn't enumerated correctly.  The virtual COM-port also eats up 6K of flash and an unknown amount of RAM.
 * The second option is to use the UART connection using the pins listed below.  This connection has the advantage of already being available on startup of the Blue Pill. 
