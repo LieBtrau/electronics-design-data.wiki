@@ -2,7 +2,7 @@ Welcome to the electronics-design-data wiki!
 
 # STM32
 ## Blue Pill
-* [Debugging](../wiki/Step-by-step-OpenOCD-debugging-on-STM32-Blue-Pill)
+* [Hardware & Debugging](../wiki/STM32-Blue-Pill)
 * [Low Power](../wiki/STM32-Blue-Pill-Low-Power)
 
 ## Nucleo
