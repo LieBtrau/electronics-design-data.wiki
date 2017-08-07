@@ -75,7 +75,3 @@ The QtCreator BareMetal setup is different for this nucleo board.  Use "usr/shar
 |Serial2|UART3| PC10| PC11|                       |
 
 * See [Nucleo pin mapping](https://github.com/rogerclarkmelbourne/Arduino_STM32/blob/master/STM32F1/variants/nucleo_f103rb/board.cpp) for the mapping of Serial objects to port pins.
-
-## Other
-* [PlatformIO](http://platformio.org/)
-* [System Workbench for SMT32](http://www.st.com/en/development-tools/sw4stm32.html)
