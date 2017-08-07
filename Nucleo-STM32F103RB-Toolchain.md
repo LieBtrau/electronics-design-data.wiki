@@ -30,9 +30,9 @@ Create ~/Arduino/blinky_nucleo/blinky_nucleo.ino with the following contents
       delay(1000);  
     }  
   
-Build your project :
+Build your project (replace /home/ctack with your own home folder):
 
-    ~/Programs/arduino-1.6.5/arduino --verify --board Arduino_STM32:STM32F1:nucleo_f103rb --pref target_package=Arduino_STM32 --pref build.path=./build --pref target_platform=STM32F1 --pref board=nucleo_f103rb $HOME/Arduino/blinky_nucleo/blinky_nucleo.ino --verbose  
+    ~/Programs/arduino-1.6.5/arduino --verify --board Arduino_STM32:STM32F1:nucleo_f103rb --pref target_package=Arduino_STM32 --pref build.path=./build --pref target_platform=STM32F1 --pref board=nucleo_f103rb /home/ctack/Arduino/blinky_nucleo/blinky_nucleo.ino --verbose  
 
 This can also easily be set in the QtCreator build settings
 
@@ -68,7 +68,12 @@ The QtCreator BareMetal setup is different for this nucleo board.  Use "usr/shar
 [Screenshot of Run Settings](https://drive.google.com/open?id=0B5_mAlpV8IjveDdES09GbzBKaEE)  
 
 ## Serial ports
-* USART2 is connected to the debugger part of the Nucleo.
+|Object |UART | TX  | RX  | Remark                |
+|-------|-----|-----|-----|-----------------------|
+|Serial |UART2|   D1| D0  | Connected to debugger |
+|Serial1|UART1|   D8| D2  |                       |
+|Serial2|UART3| PC10| PC11|                       |
+
 * See [Nucleo pin mapping](https://github.com/rogerclarkmelbourne/Arduino_STM32/blob/master/STM32F1/variants/nucleo_f103rb/board.cpp) for the mapping of Serial objects to port pins.
 
 ## Other
