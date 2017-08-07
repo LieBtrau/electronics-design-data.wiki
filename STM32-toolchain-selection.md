@@ -7,12 +7,14 @@
 
 Name | GCC based | Linux | Free
 ---|---|---|---
-**AC6 SW4STM32** | **yes** | **yes** | **yes**
+[PlatformIO](http://platformio.org/) | yes | yes | yes
+**[AC6 SW4STM32](http://www.st.com/en/development-tools/sw4stm32.html)** | **yes** | **yes** | **yes**
 Atollic TrueStudio | yes | not yet | limited version
 Coocox | yes | no | yes
 IAR EWARM | | | no
 Keil MDK-ARM-STM32 | | no | for F0/L0
 STM-Studio-STM32 | | no |
 
+## Other
 mbed is still the easiest way to a solution, but it's an online tool which doesn't offer debug functionality.  The mbed-project could be downloaded and then debugged using QtCreator.
 AC6 SW4STM32, which is Eclipse-based, is a good second option.  Easy to set up.  The configuration for Nucleo and Discovery boards is already present in the IDE.
