@@ -7,7 +7,7 @@ Welcome to the electronics-design-data wiki!
 
 ## Nucleo
 * [STM32F103RB](../Nucleo-STM32F103RB)
-    * [Toolchain](../Nucleo-STM32F103RB-Toolchain)
+    * [Toolchain](../wiki/Nucleo-STM32F103RB-Toolchain)
 * [STM32L053](../Nucleo-STM32L053)
 
 # AVR
