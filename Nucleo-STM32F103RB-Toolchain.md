@@ -32,7 +32,7 @@ Create ~/Arduino/blinky_nucleo/blinky_nucleo.ino with the following contents
   
 Build your project (replace /home/ctack with your own home folder):
 
-    ~/Programs/arduino-1.6.5/arduino --verify --board Arduino_STM32:STM32F1:nucleo_f103rb --pref target_package=Arduino_STM32 --pref build.path=./build --pref target_platform=STM32F1 --pref board=nucleo_f103rb /home/ctack/Arduino/blinky_nucleo/blinky_nucleo.ino --verbose  
+    ~/Programs/arduino-1.6.5/arduino --verify --board Arduino_STM32:STM32F1:nucleo_f103rb --pref target_package=Arduino_STM32 --pref build.path=. --pref target_platform=STM32F1 --pref board=nucleo_f103rb /home/ctack/Arduino/blinky_nucleo/blinky_nucleo.ino --verbose  
 
 This can also easily be set in the QtCreator build settings
 
