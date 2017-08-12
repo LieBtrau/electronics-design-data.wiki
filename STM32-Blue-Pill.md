@@ -46,9 +46,6 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 ## Blue Pill Remarks
 * The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
-* Arduino-toolchain:
-    * Depending of the upload method selected using compiling, the behavior of the "Serial" object will be different.  Some upload methods enable the compiler option "-DSERIAL-USB", which makes the "Serial" object use the virtual COM-port of the Blue Pill, otherwise UART1 (PA9 & PA10) is used.
-    * Enabling the compiler option "-DSERIAL-USB" will cost you 6K flash- and 1K RAM-space.
 * The STM32F103C**8**T6 is really a 64K part, not 128K.
 
 ## Blue Pill Pinout
@@ -108,9 +105,20 @@ If you connect the Blue Pill with an ST-Link debugger and want to test something
 * Tools -> Board -> Generic STM32F103C series
 * Tools -> Variant -> STM32F103C8 (20K RAM, 64K Flash)
 * Tools -> CPU-speed -> 72MHz (normal)
-* Tools -> Upload method -> STLink    
+* Tools -> Upload method -> STLink.  This means that your sketch will be compiled with the "-DSERIAL-USB" option.
+* Virtual COM-port of ST-Link can also be as Serial Monitor with the Arduino IDE.
+* You may have to push the reset button to start your sketch.
+* Serial-object to UART mappings when compiling with "-DSERIAL-USB":
 
-You may have to push the reset button to start your sketch.
+|Object |UART | TX   | RX   | Remark                |
+|-------|-----|------|------|-----------------------|
+|Serial | -   | -    | -    |micro-USB of Blue Pill |
+|Serial1|UART1| PA9  | PA10 |connected to ST-LINK   |
+|Serial2|UART2| PA2  | PA3  |                       |
+|Serial3|UART3| PB10 | PB11 |                       |
+* Arduino-toolchain:
+    * Depending of the upload method selected using compiling, the behavior of the "Serial" object will be different.  Some upload methods enable the compiler option "-DSERIAL-USB", which makes the "Serial" object use the virtual COM-port of the Blue Pill, otherwise UART1 (PA9 & PA10) is used.
+    * Enabling the compiler option "-DSERIAL-USB" will cost you 6K flash- and 1K RAM-space.
 
 ## QtCreator
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
