@@ -4,7 +4,7 @@
 * Connect VBAT to VDD
 
 # Low power modes
-* Repeated loop > 200ms -> Standby mode (start from reset every time)
+* If application has a repeated loop and every loop takes > 200ms, then use "Standby mode" (start from reset every time), which is the lowest power mode.
     * Mode entry: WFI (Wait for Interrupt) or WFE (Wait for Event) while:
         * Set SLEEPDEEP in Cortex-M3 System Control register
         * Set PDDS bit in Power Control register (PWR_CR)
