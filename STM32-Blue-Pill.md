@@ -10,9 +10,6 @@
 ### Low power
 * Replace U1 by [Richtek RT9073N-33GB](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587)
 
-### More flash memory
-* If you want 128K flash instead of 64K, replace U2 by [STM32F103C**B**T6](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420).
-
 ## STM32Nucleo as debugger : adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
 1. Remove jumpers on CN2 (ST-LINK NUCLEO)
@@ -46,7 +43,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 ## Blue Pill Remarks
 * The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
-* The STM32F103C**8**T6 is really a 64K part, not 128K.
+* The STM32F103C**8**T6 is really a 64K part, not 128K.  The debugger will refuse to debug it as a 128K part.  Code uploading using the serial bootloader with Arduino seems to work for code sizes > 64K with these parts.  * If you want 128K flash instead of 64K, replace U2 by [STM32F103C**B**T6](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420).
 
 ## Blue Pill Pinout
 ![Blue Pill Pinout](http://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
