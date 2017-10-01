@@ -12,3 +12,7 @@
     * wake up with WKP-pin rising edge.
     * all pins HiZ except WKP-pin.
 * Turn off peripherals (by clock gating) during run-mode.
+
+# Debugging
+* During code development, make sure to add a 1000ms delay before entering standby mode.  In this way, it will be prevented that the debugger can't make connection.
+* If you "brick" your device by means of the low-power modes, you can restore it by serial programming with the built-in bootloader.  See [this page](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/) for instructions.
