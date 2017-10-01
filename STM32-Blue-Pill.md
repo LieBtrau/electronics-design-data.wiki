@@ -166,7 +166,7 @@ You'll first have to build the elf-file before you can select it in this step
 ![QtCreator Kit setup](https://github.com/LieBtrau/electronics-design-data/blob/master/BluePill/Pix/runsettings_bluePill.png)
 
 # Flashing the firmware
-If you're using the Arduino-toolchain and you've debugged your application, there's noting more to do.  Debugging automatically writes the application to flash.  Disconnect the "R" from the ST-LINK debugger in case the BluePill application doesn't start.
+If you're using the Arduino-toolchain and you've debugged your application, there's nothing more to do.  Debugging automatically writes the application to flash.  Disconnect the "R" from the ST-LINK debugger in case the BluePill application doesn't start.
 
 ## More info
 * [STM32F103C8T6 Blue Pill Board with Arduino IDE on Linux](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/)
