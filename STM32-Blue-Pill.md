@@ -54,7 +54,14 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 * [Pin names for Arduino build](https://github.com/rogerclarkmelbourne/Arduino_STM32/tree/master/STM32F1/variants/generic_stm32f103c)
 * [Roger Clark info](http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/)
 
-# Command line build using the Arduino-toolchain
+# Command line build using arduino-builder
+* Open the IDE and set all the options as they should.  Build and upload your code to see if everything works.
+* Copy the build.options.json file out the the build directory to your sketch folder.
+* The following command line is an example of the use of arduino-builder  
+
+`    ~/git/Aiakos/Firmware/Aiakos$ ~/Downloads/arduino-1.6.9/arduino-builder -warnings=all -verbose -build-options-file="./build.options.json" ./Aiakos.ino    `
+
+# Command line build using the Arduino-Java toolchain
 
 The following command line has the virtual COM-port of the BluePill disabled.  "Serial" is UART1, "Serial1" is UART2.
 
