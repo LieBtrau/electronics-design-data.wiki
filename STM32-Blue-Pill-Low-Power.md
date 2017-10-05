@@ -4,6 +4,7 @@
 * Connect VBAT to VDD
 
 # Low power modes
+* [Reference](http://www.st.com/resource/en/application_note/cd00171691.pdf)
 * If application has a repeated loop and every loop takes > 200ms, then use "Standby mode" (start from reset every time), which is the lowest power mode.
     * Mode entry: WFI (Wait for Interrupt) or WFE (Wait for Event) while:
         * Set SLEEPDEEP in Cortex-M3 System Control register
