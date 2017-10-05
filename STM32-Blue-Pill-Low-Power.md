@@ -9,8 +9,8 @@
         * Set SLEEPDEEP in Cortex-M3 System Control register
         * Set PDDS bit in Power Control register (PWR_CR)
         * Clear WUF bit in Power Control/Status register (PWR_CSR)
-    * wake up with WKP-pin rising edge.
-    * all pins HiZ except WKP-pin.
+    * all pins HiZ except WKUP-pin.  WKUP pin is used for wakeup from Standby mode and forced in input pull down
+configuration (rising edge on WKUP pin wakes-up the system from Standby mode).
 * Turn off peripherals (by clock gating) during run-mode.
 
 # Debugging
