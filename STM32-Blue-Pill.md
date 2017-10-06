@@ -5,10 +5,7 @@
 
 ## Blue Pill adjustments
 * R10 0603 resistor : Replace 10K by 1K5
-* Leave jumper on BOOT0 to GND (jumper closest to B10)
-
-### Low power
-* Replace U1 by [Richtek RT9073N-33GB](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587)
+* Put jumper on BOOT0 to "1" (jumper closest to B10) during debugging.  This will avoid "bricking" your module while playing with low power modes.
 
 ## STM32Nucleo as debugger : adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
