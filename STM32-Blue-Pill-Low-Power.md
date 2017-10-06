@@ -16,4 +16,4 @@ configuration (rising edge on WKUP pin wakes-up the system from Standby mode).
 
 # Debugging
 * During code development, make sure to add a 1000ms delay before entering standby mode.  In this way, it will be prevented that the debugger can't make connection.
-* If you "brick" your device by means of the low-power modes, you can restore it by serial programming with the built-in bootloader.  See [this page](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/) for instructions.
+* Put jumper BOOT0 in the "1" position to make sure that after a reset it runs the bootloader and not your own application.  If you had been so stupid to write an application that immediately goes to standby mode, you would no longer be able to debug.  If you "brick" your device by means of the low-power modes, you can restore it by serial programming with the built-in bootloader.  See [this page](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/) for instructions.
