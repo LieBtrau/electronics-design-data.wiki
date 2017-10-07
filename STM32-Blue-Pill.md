@@ -5,7 +5,7 @@
 
 ## Blue Pill adjustments
 * R10 0603 resistor : Replace 10K by 1K5
-* Put jumper on BOOT0 to "1" (jumper closest to B10) during debugging.  This will avoid "bricking" your module while playing with low power modes.
+* Leave jumper on BOOT0 to "0" (jumper closest to B10) during debugging.  When code uploading fails, e.g. because you used standby-modes, then put BOOT0 jumper to the "1" position.
 
 ## STM32Nucleo as debugger : adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
