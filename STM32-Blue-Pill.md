@@ -53,7 +53,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 # Command line build using arduino-builder
 * Open the IDE and set all the options as they should.  Build and upload your code to see if everything works.
-* Copy the build.options.json file out the the build directory to your sketch folder.
+* Copy the build.options.json file from the build directory to your sketch folder.  On Linux systems you can typically find the build folder under `/tmp/arduino-*`.
 * The following command line is an example of the use of arduino-builder  
 
 `    ~/git/Aiakos/Firmware/Aiakos$ ~/Downloads/arduino-1.6.9/arduino-builder -warnings=all -verbose -build-options-file="./build.options.json" ./Aiakos.ino    `
