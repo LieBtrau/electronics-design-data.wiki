@@ -20,3 +20,7 @@ configuration (rising edge on WKUP pin wakes-up the system from Standby mode).
     * Push and release reset button.
     * Put jumper BOOT0 back to the "0" position.
     * Try to upload your firmware again.
+
+# Hardware connections
+* Be aware that all IO-pins, except the WKUP-pin are Hi-Z.
+    * Connect a pull-down resistor to the UART-TX pins to avoid sending spurious characters.
