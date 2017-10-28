@@ -24,3 +24,5 @@ configuration (rising edge on WKUP pin wakes-up the system from Standby mode).
 # Hardware connections
 * Be aware that all IO-pins, except the WKUP-pin are Hi-Z.
     * Connect a pull-down resistor to the UART-TX pins to avoid sending spurious characters.
+* PA12 has a 4K7 pull-up resistor connected to it.  Don't connect it to a peripheral that pulls that line low during MCU sleep.
+* The debug connection (SWD) on connector P2 is responsible for about 330µA current draw.
