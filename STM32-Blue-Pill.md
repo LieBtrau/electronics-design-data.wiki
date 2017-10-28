@@ -46,6 +46,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 ![Blue Pill Pinout](http://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
 
 ## More information
+* [Blue Pill Schematic](http://wiki.stm32duino.com/images/c/c1/Vcc-gnd.com-STM32F103C8-schematic.pdf)
 * [ST Website: Nucleo32](http://www.st.com/content/ccc/resource/technical/document/user_manual/98/2e/fa/4b/e0/82/43/b7/DM00105823.pdf/files/DM00105823.pdf/jcr:content/translations/en.DM00105823.pdf)
 * [Blue Pill STM32Duino](http://wiki.stm32duino.com/index.php?title=Blue_Pill)
 * [Pin names for Arduino build](https://github.com/rogerclarkmelbourne/Arduino_STM32/tree/master/STM32F1/variants/generic_stm32f103c)
