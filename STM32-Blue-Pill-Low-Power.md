@@ -20,9 +20,10 @@ configuration (rising edge on WKUP pin wakes-up the system from Standby mode).
     * Push and release reset button.
     * Put jumper BOOT0 back to the "0" position.
     * Try to upload your firmware again.
+* During debugging, the Blue Pill will consume 1.5mA.  Stop debugging and disconnect SWD to measure sleep current of your application.  
 
 # Hardware connections
 * Be aware that all IO-pins, except the WKUP-pin and PA12 are Hi-Z.
     * Connect a pull-down resistor to the UART-TX pins to avoid sending spurious characters.
     * PA12 has a 4K7 pull-up resistor connected to it.  Don't connect it to a peripheral that pulls that line low during Blue Pill sleep.
-* The debug connection (SWD) on connector P2 is responsible for about 330µA current draw.
+* The debug connection (SWD) on connector P2 is responsible for about 330µA current draw, even when not debugging.
