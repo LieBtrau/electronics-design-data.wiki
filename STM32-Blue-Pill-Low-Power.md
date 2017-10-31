@@ -1,6 +1,6 @@
 # Hardware modifications
 * Remove R1 (to turn off the power LED)
-* U1, Richtek RT9193, is not designed for low power.  It has 130µA quiescent current.  Replace it by a pin compatible [Richtek RT9073](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587) which only draws 3µA quiescent current.  The NCP4684 (Imax=150mA) and NCP4681 are inferior alternatives.
+* U1, Richtek RT9193, is not designed for low power.  It has 130µA quiescent current.  Replace it by a pin compatible [Richtek RT9073N-33GB](https://www.digikey.be/product-detail/en/richtek-usa-inc/RT9073N-33GB/RT9073N-33GBCT-ND/5639587) which only draws 3µA quiescent current and 80mV dropout voltage at 50mA output current.  The NCP4684 (Imax=150mA) and NCP4681 are inferior alternatives.
 * Connect VBAT to VDD
 
 # Low power modes
