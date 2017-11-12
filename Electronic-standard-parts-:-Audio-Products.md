@@ -8,3 +8,4 @@
 | | Mounting Type: Surface Mount
 | | Size / Dimension: 8.50mm x 8.50mm
 | | Frequency : 2.7KHz
+| | Port Location : Side
