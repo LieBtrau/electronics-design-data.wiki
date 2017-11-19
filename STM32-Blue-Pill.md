@@ -34,8 +34,8 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 | Blue Pill | PIN CN3 | ST-LINK    | FTDI USB TTL Cable |
 |-----------|---------|------------|--------------------|
-| A9        | RX      | TX-TARGET  | YELLOW             |
-| A10       | TX      | RX-TARGET  | ORANGE             |
+| A9 (TX)   | RX      | TX-TARGET  | YELLOW             |
+| A10 (RX)  | TX      | RX-TARGET  | ORANGE             |
 | G         |         |            | BLACK              |
 
 ## Blue Pill Remarks
