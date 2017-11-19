@@ -27,3 +27,6 @@ configuration (rising edge on WKUP pin wakes-up the system from Standby mode).
     * Connect a pull-down resistor to the UART-TX pins to avoid sending spurious characters.
     * PA12 has a 4K7 pull-up resistor connected to it.  Don't connect it to a peripheral that pulls that line low during Blue Pill sleep.
 * The debug connection (SWD) on connector P2 is responsible for about 330µA current draw, even when not debugging.
+
+# Power supply
+* The voltage on the 5V connection can be made as small as 2.5V.
