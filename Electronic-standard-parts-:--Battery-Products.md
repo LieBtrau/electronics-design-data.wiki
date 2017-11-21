@@ -1,0 +1,6 @@
+# Battery charger
+|Device | Specification| Sources | Cost |
+|-------|--------------|---------|------|
+|TP4056 module | 1A charge current, set by R3 | GREAT WALL Electronics Co., Ltd.| €0.28 |
+|              | pin 7: ON = charging | |
+|              | pin 6: ON = charging finished | |
