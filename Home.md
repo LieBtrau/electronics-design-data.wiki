@@ -1,4 +1,6 @@
 Welcome to the electronics-design-data wiki!
+# Documentation
+* [Free e-books](http://www.diagram.com.ua/english/library/)
 
 # STM32
 ## Blue Pill
