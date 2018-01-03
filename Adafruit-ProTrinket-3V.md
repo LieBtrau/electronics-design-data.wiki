@@ -16,8 +16,19 @@ It also has some drawbacks:
 ![Pinout of the ProTrinket 3V](https://cdn-learn.adafruit.com/assets/assets/000/025/646/medium640/adafruit_products_pro5.png?1432753967)
 
 # Command line
-## Building code
+## Building code with Arduino-builder
+Build your project first with the Arduino IDE to get the "build.options.json" file in the "/tmp" folder.  Later on you can invoke arduino-builder yourself using this json file.
+> arduino-builder -build-path=%{buildDir} -warnings=none -verbose -build-options-file="../QtCreator/build.options.json" ./pulse-dtmf-converter.ino --verbose
+## Building code with Arduino
 > arduino --verify --board adafruit:avr:protrinket3 --pref target_package=adafruit --pref build.path=$HOME/build --pref target_platform=avr --pref board=protrinket3 $HOME/git/Aiakos-bike/Aiakos-bike.ino --verbose
+
+## Uploading code using FTDI-connection and Arduino toolchain
+This is the preferred way of working.  Uploading is reliable and the serial connection can be used with "Serial" for debugging.
+Make sure there are no more open serial terminals on the FTDI-port before programming.
+
+Capture the avrdude command line and use it as the "run" configuration in QtCreator.  This avoids the annoying "recompile" when executing the "arduino --upload" command.  
+Example:  
+> avrdude -C/home/ctack/Downloads/arduino-1.6.9/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyUSB1 -b115200 -D -Uflash:w:/home/ctack/build/Nucleo.ino.hex:i 
 
 ## Uploading code using USB-connection and Arduino toolchain
 USB Connection can only be used for programming, not for serial debug output.  
@@ -28,14 +39,6 @@ Example:
 Capture the avrdude command line and use it as the "run" configuration in QtCreator.  This avoids the annoying "recompile" when executing the "arduino --upload" command.  
 Example:  
 > avrdude -C/home/ctack/Downloads/arduino-1.6.9/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -cusbtiny -Uflash:w:/home/ctack/build/test1.ino.hex:i 
-
-## Uploading code using FTDI-connection and Arduino toolchain
-Example:  
-> arduino --upload --board adafruit:avr:protrinket3ftdi --pref target_package=adafruit --pref build.path=/home/ctack/build --pref target_platform=avr --pref board=protrinket3ftdi  /home/ctack/git/Aiakos/Nucleo/Nucleo.ino --port /dev/ttyUSB0 --verbose
-
-Capture the avrdude command line and use it as the "run" configuration in QtCreator.  This avoids the annoying "recompile" when executing the "arduino --upload" command.  
-Example:  
-> avrdude -C/home/ctack/Downloads/arduino-1.6.9/hardware/tools/avr/etc/avrdude.conf -v -patmega328p -carduino -P/dev/ttyUSB1 -b115200 -D -Uflash:w:/home/ctack/build/Nucleo.ino.hex:i 
 
 # Library compatibility
 ## SoftwareSerial
