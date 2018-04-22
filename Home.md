@@ -13,5 +13,22 @@ Welcome to the electronics-design-data wiki!
 * [STM32L053](../wiki/Nucleo-STM32L053)
 
 # AVR
+## ATTINY85
+* [Digistump](https://hackaday.io/project/28445-usb-cdc-robosapien-v1/log/95249-getting-started-with-digistump-clone)
+    * has USB-CDC support
+    * limited IO
 ## ATMEGA328
+* ATMEGA328 ARDUINO PRO MINI 5V
+    * 16MHz
+    * No USB port
+* ATMEGA328 ARDUINO PRO MINI 3.3V
+    * 8MHz
+    * No USB port
 * [Adafruit ProTrinket 3V](../wiki/Adafruit-ProTrinket-3V)
+    * 12MHz
+    * With USB port
+    * USB port not for virtual COM-port
+* Adafruit Pro Trinket 5V
+    * 16MHz
+    * With USB port
+    * USB port not for virtual COM-port
