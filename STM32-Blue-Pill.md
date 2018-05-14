@@ -3,6 +3,15 @@
 * [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino/32326304541.html)
 * [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-ForArduin/32282374854.html)
 
+## IC Socket
+Standard 2x20pin, 0.6" row spacing sockets can be used.  
+When using the stamped & formed sockets, standard pin headers can be soldered to the Blue Pill.  No need to use special headers with fine round pins.
+* On shore Tech ED40DT
+* Assmann WSW A 40-LC-TT
+* CNC Tech 243-40-1-06
+* Amphenol DILB40P-223TLF
+* TE 1-2199299-5
+
 ## Blue Pill adjustments
 * R10 0603 resistor : Replace 10K by 1K5
 * Leave jumper on BOOT0 to "0" (jumper closest to B10) during debugging.  If code uploading fails, then try [this procedure](STM32-Blue-Pill-Low-Power#debugging)
