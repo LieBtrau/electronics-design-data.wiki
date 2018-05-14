@@ -9,7 +9,7 @@ ProTrinket has several advantages with respect to Arduino Pro Mini, Arduino Micr
 It also has some drawbacks:  
 1. 3V version works on 12MHz, not 16MHz.  12MHz is a frequency that isn't supported on many libraries.
 2. Serial communication on 115200baud doesn't work reliable (with the RN4020)  
-3. It can take several reset pushes to get into the USB-bootloader mode.  Adafruit suggests a bootloader upgrade.  It works better to reset the board by touching the reset pin with a wire connected that is connected to GND on the other end.
+3. It can take several reset pushes to get into the USB-bootloader mode.  Adafruit suggests a bootloader upgrade.  It works better to reset the board by touching the reset pin with a wire connected that is connected to GND on the other end.  An even better solution is to leave the USB altogether and use the FTDI connection for firmware upgrades.
 
 # Pinout
 [Adafruit website](https://learn.adafruit.com/introducing-pro-trinket/pinouts)  
