@@ -68,6 +68,9 @@ The QtCreator BareMetal setup is different for this nucleo board.  Use "usr/shar
 [Screenshot of Run Settings](https://drive.google.com/open?id=0B5_mAlpV8IjveDdES09GbzBKaEE)  
 
 ## Serial ports
+
+The behavior of the serial ports might depend on the programmer used.  Select "USBtinyISP" to get the following settings:
+
 |Object |UART | TX  | RX  | Remark                |
 |-------|-----|-----|-----|-----------------------|
 |Serial |UART2|   D1| D0  | Connected to debugger |
