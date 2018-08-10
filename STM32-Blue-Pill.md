@@ -78,7 +78,7 @@ The following command line has the virtual COM-port of the BluePill disabled.  "
 For the 128K MCU, replace `genericSTM32F103C_STM32F103C8` by `genericSTM32F103C_STM32F103CB`.
 
 ## More information
-* [STM32F103RB Nucleo toolchain setup](https://github.com/LieBtrau/Aiakos/wiki/STM32F103RB-Nucleo-toolchain-setup)
+* [STM32F103RB Nucleo toolchain setup](https://github.com/LieBtrau/electronics-design-data/wiki/Nucleo-STM32F103RB-Toolchain)
 * [Blue Pill with Arduino on Linux](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/)
 
 # Debugging
