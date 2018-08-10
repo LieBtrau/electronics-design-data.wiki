@@ -6,10 +6,7 @@ Follow the instructions on [this link](https://developer.mbed.org/teams/ST/wiki/
 I worked a short time with the libmaple libraries, but found that they are outdated.  The "Arduino_STM32"-project is more up to date with new processor boards such as the Nucleos. 
 
 1. Download a recent version of the Arduino toolchain from the [Arduino website](https://www.arduino.cc/en/Main/HomePage).  Some Linux versions, like Fedora have a version of Arduino included, but that version is almost always outdated.  Let's assume that you extracted it to ~/Programs.
-2. Clone the Arduino-STM32 package    
-
-    `cd ~/Programs/arduino-1.6.5/hardware`  
-    `git clone git@github.com:rogerclarkmelbourne/Arduino_STM32.git`  
+2. Follow the instructions on [emcu.eu](http://www.emcu.eu/2017/03/13/how-to-use-stm32-and-arduino-ide/).
  
 # Build and upload your first program
 ### Command line
