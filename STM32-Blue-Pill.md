@@ -1,7 +1,7 @@
 # Hardware
 ## Where to buy?
-* [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino/32326304541.html)
-* [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-ForArduin/32282374854.html)
+* [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-For-Arduino/32326304541.html) : $1.67/pce
+* [AliExpress](http://www.aliexpress.com/item/STM32F103C8T6-ARM-STM32-Minimum-System-Development-Board-Module-ForArduin/32282374854.html) : $1.78/pce
 
 ## IC Socket
 Standard 2x20pin, 0.6" row spacing sockets can be used.  
