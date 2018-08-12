@@ -34,18 +34,15 @@ The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
 If you're not powering the Blue Pill through its USB-connector, you can connect CN10.8 (5V power out) of Nucleo ST-LINK to 5V of the Blue Pill.
 
 #### Optionally connecting UART1 of Blue Pill to virtual COM-port of ST-LINK
-There are two options for a serial connection from the Blue pill to the PC.
-* Either you use the Blue Pill virtual COM-port and connect a USB cable from the Blue Pill to the PC.  This has the disadvantage that you can't send debug info as long as the USB connection of the Blue Pill hasn't enumerated correctly.  The virtual COM-port also eats up 6K of flash and an unknown amount of RAM.
-* The second option is to use the UART connection using the pins listed below.  This connection has the advantage of already being available on startup of the Blue Pill. 
 You can connect this UART to the UART pins of the ST-Link debugger.  During debugging low power application, where the MCU frequently goes to standby or stop modes, the debug connection will be lost.  The ST-LINK will not send the UART data through.  In those cases it might be beneficial to use one of these overpriced FTDI USB TTL cables to connect the Blue Pill UART port to your PC.
 
 * Open SB13 and SB14 of the ST-LINK debugger
 
-| Blue Pill | PIN CN3 | ST-LINK    | FTDI USB TTL Cable |
-|-----------|---------|------------|--------------------|
-| A9 (TX)   | RX      | TX-TARGET  | YELLOW             |
-| A10 (RX)  | TX      | RX-TARGET  | ORANGE             |
-| G         |         |            | BLACK              |
+| Blue Pill | PIN CN3  ST-LINK    | FTDI USB TTL Cable |
+|-----------|---------------------|--------------------|
+| A9 (TX)   | RX       TX-TARGET  | YELLOW             |
+| A10 (RX)  | TX       RX-TARGET  | ORANGE             |
+| G         |                     | BLACK              |
 
 ## Blue Pill Remarks
 * The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
@@ -71,9 +68,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 # Command line build using the Arduino-Java toolchain
 
-The following command line has the virtual COM-port of the BluePill disabled.  "Serial" is UART1, "Serial1" is UART2.
-
-    arduino --verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103C8 --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz --pref custom_upload_method=genericSTM32F103C_serialMethod $HOME/git/Click_BLE2_RN4020/examples/rn4020-ex1/rn4020-ex1.ino --verbose  
+    `arduino --verify --board Arduino_STM32:STM32F1:genericSTM32F103C --pref target_package=Arduino_STM32 --pref build.path=$HOME/build --pref target_platform=STM32F1 --pref board=genericSTM32F103C --pref custom_device_variant=genericSTM32F103C_STM32F103C8 --pref custom_cpu_speed=genericSTM32F103C_speed_72mhz --pref custom_upload_method=genericSTM32F103C_serialMethod $HOME/git/Click_BLE2_RN4020/examples/rn4020-ex1/rn4020-ex1.ino --verbose  `
 
 For the 128K MCU, replace `genericSTM32F103C_STM32F103C8` by `genericSTM32F103C_STM32F103CB`.
 
@@ -113,24 +108,16 @@ While openocd is running, run the gdb version of your toolchain or the one from 
 
 # Setting up IDE
 ## Arduino
-If you connect the Blue Pill with an ST-Link debugger and want to test something quickly with the Arduino IDE, this is the way to go.  Remember that the USB-Serial will be enabled.  So if you want to send serial messages to the STLink that is connected to PA9 & PA10, you'll have to use "Serial1" in your sketch.
-* Tools -> Board -> Generic STM32F103C series
-* Tools -> Variant -> STM32F103C8 (20K RAM, 64K Flash)
-* Tools -> CPU-speed -> 72MHz (normal)
-* Tools -> Upload method -> STLink.  This means that your sketch will be compiled with the "-DSERIAL-USB" option.
-* Virtual COM-port of ST-Link can also be as Serial Monitor with the Arduino IDE.
-* You may have to push the reset button to start your sketch.
-* Serial-object to UART mappings when compiling with "-DSERIAL-USB":
+If you connect the Blue Pill with an ST-Link debugger and want to test something quickly with the Arduino IDE, this is the way to go.  If you want to send serial messages to the STLink that is connected to PA9 & PA10, you'll have to use "Serial" in your sketch.
+
+![Arduino IDE settings](https://github.com/LieBtrau/electronics-design-data/raw/master/BluePill/Pix/Screenshot%20from%202018-08-12%2013-48-25.png)
 
 |Object |UART | TX   | RX   | Remark                |
 |-------|-----|------|------|-----------------------|
-|Serial | -   | -    | -    |micro-USB of Blue Pill |
+|Serial |UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial1|UART1| PA9  | PA10 |connected to ST-LINK   |
-|Serial2|UART2| PA2  | PA3  |                       |
-|Serial3|UART3| PB10 | PB11 |                       |
-* Arduino-toolchain:
-    * Depending of the upload method selected using compiling, the behavior of the "Serial" object will be different.  Some upload methods enable the compiler option "-DSERIAL-USB", which makes the "Serial" object use the virtual COM-port of the Blue Pill, otherwise UART1 (PA9 & PA10) is used.
-    * Enabling the compiler option "-DSERIAL-USB" will cost you 6K flash- and 1K RAM-space.
+|Serial2|UART2| PA2  | PA3  |needs to be defined in buildopts.h|
+|Serial3|UART3| PB10 | PB11 |needs to be defined in buildopts.h|
 
 ## QtCreator
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
