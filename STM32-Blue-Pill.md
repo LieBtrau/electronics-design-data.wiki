@@ -59,6 +59,10 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 * [Pin names for Arduino build](https://github.com/rogerclarkmelbourne/Arduino_STM32/tree/master/STM32F1/variants/generic_stm32f103c)
 * [Roger Clark info](http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/)
 
+# Available cores
+* [Official ST core, HAL based](https://github.com/stm32duino/Arduino_Core_STM32)
+* [Leaflabs core](https://github.com/rogerclarkmelbourne/Arduino_STM32)
+
 # Command line build using arduino-builder
 * Open the IDE and set all the options as they should.  Build and upload your code to see if everything works.
 * Copy the build.options.json file from the build directory to your sketch folder.  On Linux systems you can typically find the build folder under `/tmp/arduino-*`.
