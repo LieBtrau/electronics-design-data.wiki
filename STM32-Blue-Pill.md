@@ -120,8 +120,8 @@ If you connect the Blue Pill with an ST-Link debugger and want to test something
 |-------|-----|------|------|-----------------------|
 |Serial |UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial1|UART1| PA9  | PA10 |connected to ST-LINK   |
-|Serial2|UART2| PA2  | PA3  |needs to be defined in buildopts.h|
-|Serial3|UART3| PB10 | PB11 |needs to be defined in buildopts.h|
+|Serial2|UART2| PA2  | PA3  |put "-DENABLE_HWSERIAL2" in build_opt.h and add it to the sketch folder |
+|Serial3|UART3| PB10 | PB11 |put "-DENABLE_HWSERIAL3" in build_opt.h and add it to the sketch folder|
 
 ## QtCreator
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
