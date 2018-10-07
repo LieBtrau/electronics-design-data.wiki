@@ -61,7 +61,9 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 
 # Available cores
 * [Official ST core, HAL based](https://github.com/stm32duino/Arduino_Core_STM32)
+    * Supports many STM32 cores
 * [Leaflabs core](https://github.com/rogerclarkmelbourne/Arduino_STM32)
+    * Roger Clark
 
 # Command line build using arduino-builder
 * Open the IDE and set all the options as they should.  Build and upload your code to see if everything works.
@@ -116,12 +118,16 @@ If you connect the Blue Pill with an ST-Link debugger and want to test something
 
 ![Arduino IDE settings](https://github.com/LieBtrau/electronics-design-data/raw/master/BluePill/Pix/Screenshot%20from%202018-08-12%2013-48-25.png)
 
+## Serial port settings for the official ST core
 |Object |UART | TX   | RX   | Remark                |
 |-------|-----|------|------|-----------------------|
 |Serial |UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial1|UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial2|UART2| PA2  | PA3  |put "-DENABLE_HWSERIAL2" in build_opt.h and add it to the sketch folder |
 |Serial3|UART3| PB10 | PB11 |put "-DENABLE_HWSERIAL3" in build_opt.h and add it to the sketch folder|
+
+## Serial port settings for the Leaflabs core
+Serial port settings depend on the way of uploading your code that is chosen in the Arduino IDE.
 
 ## QtCreator
 Open a new project: File -> New File or Project... -> Import Project -> Import Existing Project:
@@ -175,5 +181,5 @@ You'll first have to build the elf-file before you can select it in this step
 If you're using the Arduino-toolchain and you've debugged your application, there's nothing more to do.  Debugging automatically writes the application to flash.  Disconnect the "R" from the ST-LINK debugger in case the BluePill application doesn't start.
 
 ## More info
-* [STM32F103C8T6 Blue Pill Board with Arduino IDE on Linux](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/)
+* [STM32F103C8T6 Blue Pill Board with Arduino IDE on Linux](https://squonk42.wordpress.com/2016/11/13/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/)
 * [CuVoodoo](https://wiki.cuvoodoo.info/doku.php?id=stm32f1xx) (many different flashing options listed)
