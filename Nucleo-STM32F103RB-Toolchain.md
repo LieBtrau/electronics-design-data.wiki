@@ -42,6 +42,9 @@ On my computer, the Nucleo appears as "/run/media/ctack/NODE_F103RB"
 
 If you don't need debugging, you could set the above command line up in the run settings of QtCreator.
 
+# Pitfalls
+1. When debugging or uploading code with the STLINKV2 and using the UART connection of the STLINKV2, be sure not to flood the STLINKV2 with serial data.  The device will loose USB connection.  The solution is to disconnect the UART lines from the STLINKV2 to your debugging target.
+
 # Working with Arduino libraries
 The above toolchain only wants to build and link libraries when they are in the ~/Arduino/libraries folder.  An extra conditions is that the name of the library must match the folder name.  
 Libraries that you check out from git don't always have that structure.  An elegant workaround is to use symlinks.  
