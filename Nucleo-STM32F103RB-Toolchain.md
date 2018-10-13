@@ -3,10 +3,12 @@ The Nucleo boards I received had an older ST-Link firmware which didn't work ver
 Follow the instructions on [this link](https://developer.mbed.org/teams/ST/wiki/Nucleo-Firmware) to update your board.
 
 # Toolchain setup
-I worked a short time with the libmaple libraries, but found that they are outdated.  The "Arduino_STM32"-project is more up to date with new processor boards such as the Nucleos. 
+I worked a short time with the libmaple libraries, but found that they are outdated.  You can opt for two toolchains.  Either use the Stm32duino toolchain, based on libmaple, or use the newer HAL MX toolchain.  
 
 1. Download a recent version of the Arduino toolchain from the [Arduino website](https://www.arduino.cc/en/Main/HomePage).  Some Linux versions, like Fedora have a version of Arduino included, but that version is almost always outdated.  Let's assume that you extracted it to ~/Programs.
-2. Follow the instructions about ["How to use STM32 in the ARDUINO IDE"](http://www.emcu.eu/2017/03/13/how-to-use-stm32-and-arduino-ide/).
+2.
+    - For the HAL MX toolchain, follow the instructions about ["How to use STM32 in the ARDUINO IDE"](http://www.emcu.eu/2017/03/13/how-to-use-stm32-and-arduino-ide/).
+    - For the STM32Duino toolchain, follow the instructions on [github](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation).
  
 # Build and upload your first program
 ### Command line
