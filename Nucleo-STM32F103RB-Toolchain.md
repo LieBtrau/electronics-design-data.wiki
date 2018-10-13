@@ -8,7 +8,7 @@ I worked a short time with the libmaple libraries, but found that they are outda
 1. Download a recent version of the Arduino toolchain from the [Arduino website](https://www.arduino.cc/en/Main/HomePage).  Some Linux versions, like Fedora have a version of Arduino included, but that version is almost always outdated.  Let's assume that you extracted it to ~/Programs.
 2.
     - For the HAL MX toolchain, follow the instructions about ["How to use STM32 in the ARDUINO IDE"](http://www.emcu.eu/2017/03/13/how-to-use-stm32-and-arduino-ide/).
-    - For the STM32Duino toolchain, follow the instructions on [github](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Installation).
+    - For the STM32Duino toolchain, follow the instructions on [Set up STM32 "blue pill" for Arduino IDE](https://www.onetransistor.eu/2017/11/stm32-bluepill-arduino-ide.html).
  
 # Build and upload your first program
 ### Command line
