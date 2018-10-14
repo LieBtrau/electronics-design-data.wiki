@@ -5,7 +5,7 @@
 
 ## IC Socket
 Standard 2x20pin, 0.6" row spacing sockets can be used.  
-When using the stamped & formed sockets, standard pin headers can be soldered to the Blue Pill.  No need to use special headers with fine round pins.
+When using the stamped & formed sockets, standard pin headers can be soldered to the Blue Pill.  No need to use special headers with fine round pins.  To limit the stacking height, the pin headers can be inserted from top and soldered on bottom side.  
 * On shore Tech ED40DT
 * Assmann WSW A 40-LC-TT
 * CNC Tech 243-40-1-06
@@ -62,8 +62,8 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 # Available cores
 * [Official ST core, HAL based](https://github.com/stm32duino/Arduino_Core_STM32)
     * Supports many STM32 cores
-* [Leaflabs core](https://github.com/rogerclarkmelbourne/Arduino_STM32)
-    * Roger Clark
+* [Stm32Duino core, Leaflabs based](https://github.com/rogerclarkmelbourne/Arduino_STM32)
+    * better support for Timers
 
 # Command line build using arduino-builder
 * Open the IDE and set all the options as they should.  Build and upload your code to see if everything works.
@@ -114,19 +114,26 @@ While openocd is running, run the gdb version of your toolchain or the one from 
 
 # Setting up IDE
 ## Arduino
-If you connect the Blue Pill with an ST-Link debugger and want to test something quickly with the Arduino IDE, this is the way to go.  If you want to send serial messages to the STLink that is connected to PA9 & PA10, you'll have to use "Serial" in your sketch.
+If you connect the Blue Pill with an ST-Link debugger and want to test something quickly with the Arduino IDE, this is the way to go.
 
 ![Arduino IDE settings](https://github.com/LieBtrau/electronics-design-data/raw/master/BluePill/Pix/Screenshot%20from%202018-08-12%2013-48-25.png)
 
-## Serial port settings for the official ST core
+## Serial port settings for the HAL MX core
 |Object |UART | TX   | RX   | Remark                |
 |-------|-----|------|------|-----------------------|
 |Serial |UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial1|UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial2|UART2| PA2  | PA3  |put "-DENABLE_HWSERIAL2" in build_opt.h and add it to the sketch folder |
-|Serial3|UART3| PB10 | PB11 |put "-DENABLE_HWSERIAL3" in build_opt.h and add it to the sketch folder|
+|Serial3|UART3| PB10 | PB11 |put "-DENABLE_HWSERIAL3" in build_opt.h and add it to the sketch folder |
 
-## Serial port settings for the Leaflabs core
+## Serial port settings for the STM32Duino core
+|Object |UART | TX   | RX   | Remark                |
+|-------|-----|------|------|-----------------------|
+|Serial |     |      |      |USB when upload method = STLINK|
+|Serial1|UART1| PA9  | PA10 |when upload method = STLINK|
+|Serial2|
+|Serial3|
+
 Serial port settings depend on the way of uploading your code that is chosen in the Arduino IDE.
 
 ## QtCreator
