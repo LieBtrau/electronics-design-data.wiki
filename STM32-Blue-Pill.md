@@ -85,6 +85,12 @@ For the 128K MCU, replace `genericSTM32F103C_STM32F103C8` by `genericSTM32F103C_
 # Debugging
 ## Installation
     sudo apt install openocd
+Download the "ST-LINK, ST-LINK/V2, ST-LINK/V2-1 firmware upgrade" from the ST website.  Run it and copy the udev rules.
+
+    udevadm control --reload-rules && udevadm trigger
+
+If that doesn't work, then reboot your computer.
+
 ## Checking openOcd connection
 Open a terminal and run the following command
 
@@ -99,6 +105,8 @@ Pressing the reset button one might fix the debug connection.
 
 ## Check with gdb
 While openocd is running, run the gdb version of your toolchain or the one from Fedora in another terminal window.  The following commands should work without generating errors.
+In case you're working with PlatformIO, arm-none-eabi-gdb will be installed in your home directory.  You can access it by:
+    /home/$USER/.platformio/packages/toolchain-gccarmnoneeabi/bin/arm-none-eabi-gdb
 
     :~$ arm-none-eabi-gdb  
     (gdb) target remote :3333  
