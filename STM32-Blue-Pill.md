@@ -83,6 +83,8 @@ For the 128K MCU, replace `genericSTM32F103C_STM32F103C8` by `genericSTM32F103C_
 * [Blue Pill with Arduino on Linux](http://www.wifi4things.com/stm32f103c8t6-blue-pill-board-with-arduino-ide-on-linux/)
 
 # Debugging
+## Installation
+    sudo apt install openocd
 ## Checking openOcd connection
 Open a terminal and run the following command
 
