@@ -60,7 +60,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 * [Roger Clark info](http://www.rogerclark.net/stm32f103-and-maple-maple-mini-with-arduino-1-5-x-ide/)
 
 # Available cores
-* [Official ST core, HAL based](https://github.com/stm32duino/Arduino_Core_STM32)
+* [Official ST core, HAL based, STM32Duino](https://github.com/stm32duino/Arduino_Core_STM32)
     * Supports many STM32 cores
 * [Stm32Duino core, Leaflabs based](https://github.com/rogerclarkmelbourne/Arduino_STM32)
     * better support for Timers
