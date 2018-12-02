@@ -20,6 +20,7 @@
 # DC DC Converter IC
 | Device | Specifications | Sources |
 |--------|----------------|---------|
-| Boost converter | Vin = 0.8 to 5.5V    | MCP1640 (Digikey, LCSC) |
+| Boost converter | Vin = 0.8 to 5.5V    | True output disconnect : MCP1640 & MCP1640B (Digikey, LCSC), not MCP1640C or D |
 |                 | Vout = 2 to 5.5V | MP3120 compatible to AAT1217 |
 |                 | Iout max = 350mA |
+|                 | EN = active high | 
