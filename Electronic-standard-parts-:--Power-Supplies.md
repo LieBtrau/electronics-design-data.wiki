@@ -1,4 +1,4 @@
-# DC DC Converters
+# DC DC Converters Board Mount
 
 | Device | Specifications | Sources |
 |--------|----------------|---------|
@@ -16,3 +16,10 @@
 |                 | Output current : 2A |
 |                 | Efficiency : 95% |
 |                 | Switching frequency : 1.2MHz |
+
+# DC DC Converter IC
+| Device | Specifications | Sources |
+|--------|----------------|---------|
+| Boost converter | Vin = 0.8 to 5.5V    | MCP1640 (Digikey, LCSC) |
+|                 | Vout = 2 to 5.5V | MP3120 compatible to AAT1217 |
+|                 | Iout max = 350mA |
