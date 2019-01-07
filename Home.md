@@ -3,6 +3,7 @@ Welcome to the electronics-design-data wiki!
 * [Free e-books](http://www.diagram.com.ua/english/library/)
 * [Free magazines (Elektor)](https://magazinelib.com/)
 * [Old Elektor articles 70s-80s](http://www.robkalmeijer.nl/techniek/electronica/electronicabladen/elektuur/)
+* [Archive](https://archive.org/details/ElektorMagazine)
 
 # STM32
 ## Blue Pill
