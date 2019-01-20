@@ -64,6 +64,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
     * Supports many STM32 cores
 * [Stm32Duino core, Leaflabs based](https://github.com/rogerclarkmelbourne/Arduino_STM32)
     * better support for Timers
+    * no longer used by platformio as of beginning of 2019.
 
 # Command line build using arduino-builder
 * Open the IDE and set all the options as they should.  Build and upload your code to see if everything works.
