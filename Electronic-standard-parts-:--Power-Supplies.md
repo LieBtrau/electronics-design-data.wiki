@@ -17,6 +17,18 @@
 |                 | Efficiency : 95% |
 |                 | Switching frequency : 1.2MHz |
 
+## Buck boost converter
+* AliExpress [32757272432](https://www.aliexpress.com/item/2PCS-Auto-Buck-Boost-DC-DC-Converter-Voltage-regulator-module-0-9-6V-to-3-3V/32757272432.html)
+* Vin : 0.9-6V
+* Vout : 3V3
+* Iout : 850mA
+
+## Buck boost converter
+* AliExpress [32892547111](https://www.aliexpress.com/item/DC-DC-Automatic-Buck-Boost-Power-Module-Input-3-15V-Output-3-3V-Step-Up-and/32892547111.html)
+* Vin : 3-15V
+* Vout : 3V3
+* Iout : ?
+
 # DC DC Converter IC
 | Device | Specifications | Sources |
 |--------|----------------|---------|
