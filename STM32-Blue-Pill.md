@@ -130,21 +130,13 @@ If you connect the Blue Pill with an ST-Link debugger and want to test something
 
 ![Arduino IDE settings](https://github.com/LieBtrau/electronics-design-data/raw/master/BluePill/Pix/Screenshot%20from%202018-08-12%2013-48-25.png)
 
-## Serial port settings for the HAL MX core
+## Serial port settings for the HAL MX core, when Serial-USB is disabled (build_unflags = -DSERIAL_USB)
 |Object |UART | TX   | RX   | Remark                |
 |-------|-----|------|------|-----------------------|
 |Serial |UART1| PA9  | PA10 |connected to ST-LINK   |
 |Serial1|UART1| PA9  | PA10 |connected to ST-LINK   |
-|Serial2|UART2| PA2  | PA3  |put "-DENABLE_HWSERIAL2" in build_opt.h and add it to the sketch folder |
-|Serial3|UART3| PB10 | PB11 |put "-DENABLE_HWSERIAL3" in build_opt.h and add it to the sketch folder |
-
-## Serial port settings for the STM32Duino core
-|Object |UART | TX   | RX   | Remark                |
-|-------|-----|------|------|-----------------------|
-|Serial |     |      |      |USB when upload method = STLINK|
-|Serial1|UART1| PA9  | PA10 |when upload method = STLINK|
-|Serial2|
-|Serial3|
+|Serial2|UART2| PA2  | PA3  |add "build_flags = -DENABLE_HWSERIAL2" to platformio.ini |
+|Serial3|UART3| PB10 | PB11 |add "build_flags = -DENABLE_HWSERIAL3" to platformio.ini |
 
 Serial port settings depend on the way of uploading your code that is chosen in the Arduino IDE.
 
