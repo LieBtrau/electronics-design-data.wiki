@@ -52,7 +52,7 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 * If you want 128K flash instead of 64K, replace U2 by [STM32F103C**B**T6](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420).
 
 ## Blue Pill Pinout
-![Blue Pill Pinout](http://wiki.stm32duino.com/images/thumb/a/ae/Bluepillpinout.gif/700px-Bluepillpinout.gif)
+![Blue Pill Pinout](https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F45%2F44%2F12%2F454412daa2dbb5d8def63295b9837499.jpg&f=1)
 
 ## More information
 * [Blue Pill Schematic](http://wiki.stm32duino.com/images/c/c1/Vcc-gnd.com-STM32F103C8-schematic.pdf)
