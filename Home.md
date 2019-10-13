@@ -24,7 +24,7 @@ Welcome to the electronics-design-data wiki!
 * [ATMEGA328 ARDUINO PRO MINI 5V](https://www.aliexpress.com/item/ATMEGA328-Pro-Mini-328-Mini-ATMEGA328-5V-16MHz-Board-5V-16M-For-Arduino-Compatible-Nano/32841010595.html)
     * 16MHz
     * No USB port
-* [ATMEGA328 ARDUINO PRO MINI 3.3V](../wiki/ATMEGA328-ARDUINO-PRO-MINI-3.3V)
+* [ATMEGA328 ARDUINO PRO MINI 3.3V](https://hackaday.io/page/6618-low-end-mcu-selection)
 * [Adafruit ProTrinket 3V](../wiki/Adafruit-ProTrinket-3V)
     * 12MHz
     * With USB port
