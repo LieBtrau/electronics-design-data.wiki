@@ -48,8 +48,9 @@ You can connect this UART to the UART pins of the ST-Link debugger.  During debu
 ## Blue Pill Remarks
 * The STM32F103 doesn't have internal EEPROM.  Arduino libraries that emulate flash sectors as EEPROM exist.  I experienced trouble (maybe because code size was already >60KB and EEPROM size is 16KB)?  In debug mode it works (maybe because access to program flash is open then), not in run mode.
 * The LED connected to PC13 is active low, unlike the Nucleo or Arduino boards.
-* The STM32F103C**8**T6 is really a 64K part, not 128K.  The debugger will refuse to debug it as a 128K part.  Code uploading using the serial bootloader with Arduino seems to work for code sizes > 64K with these parts.  
+* The STM32F103C**8**T6 is really a 64K part, not 128K.  The debugger will refuse to debug it as a 128K part.  Code uploading using the serial bootloader with Arduino seems to work for code sizes > 64K with these parts.  PlatformIO also seems to ignore the 64K limitation. 
 * If you want 128K flash instead of 64K, replace U2 by [STM32F103C**B**T6](https://www.digikey.com/product-detail/en/stmicroelectronics/STM32F103CBT6/497-6288-ND/1754420).
+* The STM32F103 doesn't have an I²C repeated start condition in the Arduino-STM32 framework.
 
 ## Blue Pill Pinout
 ![Blue Pill Pinout](https://proxy.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F45%2F44%2F12%2F454412daa2dbb5d8def63295b9837499.jpg&f=1)
