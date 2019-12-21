@@ -16,7 +16,7 @@ When using the stamped & formed sockets, standard pin headers can be soldered to
 ## Blue Pill adjustments
 * R10 0603 resistor : Replace 10K by 1K5
 * Leave jumper on BOOT0 to "0" (jumper closest to B10) during debugging.  If code uploading fails, then try [this procedure](STM32-Blue-Pill-Low-Power#debugging)
-* Check the RTC crystal.  Some crystals lag 8s/min.  Totally useless.
+* Replace C9 & C12 by 6.8pF or 8.2pF.  If you leave the 20pF in place, the RTC crystal might not oscillate.
 
 ## STM32Nucleo as debugger : adjustments
 The ST-Link part of an STM32Nucleo will be used for debugging the Blue Pill.
