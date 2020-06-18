@@ -23,6 +23,8 @@ Build your project first with the Arduino IDE to get the "build.options.json" fi
 ## Building code with Arduino
 > arduino --verify --board adafruit:avr:protrinket3 --pref target_package=adafruit --pref build.path=$HOME/build --pref target_platform=avr --pref board=protrinket3 $HOME/git/Aiakos-bike/Aiakos-bike.ino --verbose
 
+## Reflashing bootloader
+Use the instructions on [Adafruit Re-programming Bootloader](https://learn.adafruit.com/introducing-pro-trinket/re-programming-bootloader)
 ## Uploading code using FTDI-connection and Arduino toolchain
 This is the preferred way of working.  Uploading is reliable and the serial connection can be used with "Serial" for debugging.
 Make sure there are no more open serial terminals on the FTDI-port before programming.
